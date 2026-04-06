@@ -1,0 +1,344 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|c:\\users\\00325100\\source\\repos\\officepresencetrackingsystem\\officepresencetrackingsystem\\services\\presenceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|solutionrelative:officepresencetrackingsystem\\services\\presenceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|c:\\users\\00325100\\source\\repos\\officepresencetrackingsystem\\officepresencetrackingsystem\\controllers\\presencecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|solutionrelative:officepresencetrackingsystem\\controllers\\presencecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|c:\\users\\00325100\\source\\repos\\officepresencetrackingsystem\\officepresencetrackingsystem\\repositories\\presencerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|solutionrelative:officepresencetrackingsystem\\repositories\\presencerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|c:\\users\\00325100\\source\\repos\\officepresencetrackingsystem\\officepresencetrackingsystem\\repositories\\interfaces\\ipresencerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|solutionrelative:officepresencetrackingsystem\\repositories\\interfaces\\ipresencerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|c:\\users\\00325100\\source\\repos\\officepresencetrackingsystem\\officepresencetrackingsystem\\models\\wifilog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|solutionrelative:officepresencetrackingsystem\\models\\wifilog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|c:\\users\\00325100\\source\\repos\\officepresencetrackingsystem\\officepresencetrackingsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|solutionrelative:officepresencetrackingsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|c:\\users\\00325100\\source\\repos\\officepresencetrackingsystem\\officepresencetrackingsystem\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|solutionrelative:officepresencetrackingsystem\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|c:\\users\\00325100\\source\\repos\\officepresencetrackingsystem\\officepresencetrackingsystem\\controllers\\logscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|solutionrelative:officepresencetrackingsystem\\controllers\\logscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|c:\\users\\00325100\\source\\repos\\officepresencetrackingsystem\\officepresencetrackingsystem\\services\\interfaces\\ipresenceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|solutionrelative:officepresencetrackingsystem\\services\\interfaces\\ipresenceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|c:\\users\\00325100\\source\\repos\\officepresencetrackingsystem\\officepresencetrackingsystem\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|solutionrelative:officepresencetrackingsystem\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|c:\\users\\00325100\\source\\repos\\officepresencetrackingsystem\\officepresencetrackingsystem\\officepresencetrackingsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|solutionrelative:officepresencetrackingsystem\\officepresencetrackingsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|c:\\users\\00325100\\source\\repos\\officepresencetrackingsystem\\officepresencetrackingsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|solutionrelative:officepresencetrackingsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|c:\\users\\00325100\\source\\repos\\officepresencetrackingsystem\\officepresencetrackingsystem\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|solutionrelative:officepresencetrackingsystem\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|c:\\users\\00325100\\source\\repos\\officepresencetrackingsystem\\officepresencetrackingsystem\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|solutionrelative:officepresencetrackingsystem\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|c:\\users\\00325100\\source\\repos\\officepresencetrackingsystem\\officepresencetrackingsystem\\models\\presencerecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|solutionrelative:officepresencetrackingsystem\\models\\presencerecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|c:\\users\\00325100\\source\\repos\\officepresencetrackingsystem\\officepresencetrackingsystem\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|solutionrelative:officepresencetrackingsystem\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|c:\\users\\00325100\\source\\repos\\officepresencetrackingsystem\\officepresencetrackingsystem\\helpers\\csvparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|solutionrelative:officepresencetrackingsystem\\helpers\\csvparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|c:\\users\\00325100\\source\\repos\\officepresencetrackingsystem\\officepresencetrackingsystem\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|solutionrelative:officepresencetrackingsystem\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|c:\\users\\00325100\\source\\repos\\officepresencetrackingsystem\\officepresencetrackingsystem\\constants\\statusconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7B4224A-F4B6-87BA-8236-7A2D9A0BA0BD}|OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj|solutionrelative:officepresencetrackingsystem\\constants\\statusconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LogsController.cs",
+              "DocumentMoniker": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\Controllers\\LogsController.cs",
+              "RelativeDocumentMoniker": "OfficePresenceTrackingSystem\\Controllers\\LogsController.cs",
+              "ToolTip": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\Controllers\\LogsController.cs",
+              "RelativeToolTip": "OfficePresenceTrackingSystem\\Controllers\\LogsController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADgAAADZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T01:44:07.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IPresenceRepository.cs",
+              "DocumentMoniker": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\Repositories\\Interfaces\\IPresenceRepository.cs",
+              "RelativeDocumentMoniker": "OfficePresenceTrackingSystem\\Repositories\\Interfaces\\IPresenceRepository.cs",
+              "ToolTip": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\Repositories\\Interfaces\\IPresenceRepository.cs",
+              "RelativeToolTip": "OfficePresenceTrackingSystem\\Repositories\\Interfaces\\IPresenceRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T02:25:32.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "OfficePresenceTrackingSystem\\DTOs\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "OfficePresenceTrackingSystem\\DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAACOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T02:24:00.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WifiLog.cs",
+              "DocumentMoniker": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\Models\\WifiLog.cs",
+              "RelativeDocumentMoniker": "OfficePresenceTrackingSystem\\Models\\WifiLog.cs",
+              "ToolTip": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\Models\\WifiLog.cs",
+              "RelativeToolTip": "OfficePresenceTrackingSystem\\Models\\WifiLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T04:53:57.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PresenceRepository.cs",
+              "DocumentMoniker": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\Repositories\\PresenceRepository.cs",
+              "RelativeDocumentMoniker": "OfficePresenceTrackingSystem\\Repositories\\PresenceRepository.cs",
+              "ToolTip": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\Repositories\\PresenceRepository.cs",
+              "RelativeToolTip": "OfficePresenceTrackingSystem\\Repositories\\PresenceRepository.cs",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAhwK0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T02:26:02.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PresenceController.cs",
+              "DocumentMoniker": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\Controllers\\PresenceController.cs",
+              "RelativeDocumentMoniker": "OfficePresenceTrackingSystem\\Controllers\\PresenceController.cs",
+              "ToolTip": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\Controllers\\PresenceController.cs",
+              "RelativeToolTip": "OfficePresenceTrackingSystem\\Controllers\\PresenceController.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAxwIAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T02:23:01.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PresenceService.cs",
+              "DocumentMoniker": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\Services\\PresenceService.cs",
+              "RelativeDocumentMoniker": "OfficePresenceTrackingSystem\\Services\\PresenceService.cs",
+              "ToolTip": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\Services\\PresenceService.cs",
+              "RelativeToolTip": "OfficePresenceTrackingSystem\\Services\\PresenceService.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAAAFAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T09:16:04.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\Program.cs",
+              "RelativeDocumentMoniker": "OfficePresenceTrackingSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\Program.cs",
+              "RelativeToolTip": "OfficePresenceTrackingSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T01:53:04.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IPresenceService.cs",
+              "DocumentMoniker": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\Services\\Interfaces\\IPresenceService.cs",
+              "RelativeDocumentMoniker": "OfficePresenceTrackingSystem\\Services\\Interfaces\\IPresenceService.cs",
+              "ToolTip": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\Services\\Interfaces\\IPresenceService.cs",
+              "RelativeToolTip": "OfficePresenceTrackingSystem\\Services\\Interfaces\\IPresenceService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABFAgAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T01:48:22.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "OfficePresenceTrackingSystem\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "OfficePresenceTrackingSystem\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T02:23:40.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "OfficePresenceTrackingSystem\\Services\\JwtService.cs",
+              "ToolTip": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\Services\\JwtService.cs",
+              "RelativeToolTip": "OfficePresenceTrackingSystem\\Services\\JwtService.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwCYAAAC5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T09:27:56.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OfficePresenceTrackingSystem",
+              "DocumentMoniker": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj",
+              "RelativeDocumentMoniker": "OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj",
+              "ToolTip": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj",
+              "RelativeToolTip": "OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-02T06:00:37.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "OfficePresenceTrackingSystem\\appsettings.json",
+              "ToolTip": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\appsettings.json",
+              "RelativeToolTip": "OfficePresenceTrackingSystem\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-30T01:51:26.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\Models\\User.cs",
+              "RelativeDocumentMoniker": "OfficePresenceTrackingSystem\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\Models\\User.cs",
+              "RelativeToolTip": "OfficePresenceTrackingSystem\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABiAQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T04:53:48.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "OfficePresenceTrackingSystem\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\Models\\Employee.cs",
+              "RelativeToolTip": "OfficePresenceTrackingSystem\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABVAQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T02:25:18.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CsvParser.cs",
+              "DocumentMoniker": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\Helpers\\CsvParser.cs",
+              "RelativeDocumentMoniker": "OfficePresenceTrackingSystem\\Helpers\\CsvParser.cs",
+              "ToolTip": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\Helpers\\CsvParser.cs",
+              "RelativeToolTip": "OfficePresenceTrackingSystem\\Helpers\\CsvParser.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAYwCIAAAB0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T02:24:30.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PresenceRecord.cs",
+              "DocumentMoniker": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\Models\\PresenceRecord.cs",
+              "RelativeDocumentMoniker": "OfficePresenceTrackingSystem\\Models\\PresenceRecord.cs",
+              "ToolTip": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\Models\\PresenceRecord.cs",
+              "RelativeToolTip": "OfficePresenceTrackingSystem\\Models\\PresenceRecord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABOAQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T02:25:23.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "OfficePresenceTrackingSystem\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "OfficePresenceTrackingSystem\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAC6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T01:51:55.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "StatusConstants.cs",
+              "DocumentMoniker": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\Constants\\StatusConstants.cs",
+              "RelativeDocumentMoniker": "OfficePresenceTrackingSystem\\Constants\\StatusConstants.cs",
+              "ToolTip": "C:\\Users\\00325100\\source\\repos\\OfficePresenceTrackingSystem\\OfficePresenceTrackingSystem\\Constants\\StatusConstants.cs",
+              "RelativeToolTip": "OfficePresenceTrackingSystem\\Constants\\StatusConstants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T04:07:04.542Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
