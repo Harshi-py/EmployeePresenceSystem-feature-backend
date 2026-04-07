@@ -308,3 +308,4 @@ C:\Users\00325104\OneDrive - Nexer AB\Desktop\EmployeePresenceSystem-feature-bac
 C:\Users\00325104\OneDrive - Nexer AB\Desktop\EmployeePresenceSystem-feature-backend\OfficePresenceTrackingSystem\obj\Debug\net8.0\OfficePresenceTrackingSystem.pdb
 C:\Users\00325104\OneDrive - Nexer AB\Desktop\EmployeePresenceSystem-feature-backend\OfficePresenceTrackingSystem\obj\Debug\net8.0\OfficePresenceTrackingSystem.genruntimeconfig.cache
 C:\Users\00325104\OneDrive - Nexer AB\Desktop\EmployeePresenceSystem-feature-backend\OfficePresenceTrackingSystem\obj\Debug\net8.0\ref\OfficePresenceTrackingSystem.dll
+C:\Users\00325104\OneDrive - Nexer AB\Desktop\EmployeePresenceSystem-feature-backend\OfficePresenceTrackingSystem\obj\Debug\net8.0\OfficePresenceTrackingSystem.sourcelink.json
